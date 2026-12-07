@@ -7,7 +7,7 @@
   <a href="https://github.com/Horonomos-laps/Yana-AI">Yana-AI</a> ·
   <a href="https://github.com/Horonomos-laps/Yana-studio">Yana-studio</a> ·
   <a href="https://github.com/Horonomos-laps/yana-web">yana-web</a> ·
-  <a href="https://horonomos/whitepaper.html">Technical report</a>
+  <a href="https://horonomos.com/whitepaper.html">Technical report</a>
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@
   <a href="#the-apps">The apps</a> ·
   <a href="#build-from-source">Build</a> ·
   <a href="#status">Status</a> ·
-  <a href="https://horonomos">Website</a>
+  <a href="https://horonomos.com">Website</a>
 </p>
 
 <p align="center">
@@ -97,7 +97,7 @@ Humans before automation · Safety before speed · Evidence before confidence ·
 
 ## Contact
 
-[Website](https://horonomos) · [Personal site](https://me.vutam.link) · [phamlongh230@gmail.com](mailto:phamlongh230@gmail.com) · [TikTok](https://www.tiktok.com/@.yana018) · [Facebook](https://www.facebook.com/vutam1810)
+[Website](https://horonomos.com) · [Personal site](https://me.vutam.link) · [phamlongh230@gmail.com](mailto:phamlongh230@gmail.com) · [TikTok](https://www.tiktok.com/@.yana018) · [Facebook](https://www.facebook.com/vutam1810)
 
 <p align="center">
   <sub><strong>Yana AI exists because the human remains the final decision-maker.</strong></sub>
