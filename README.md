@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://yana.vutam.link"><strong>yana.vutam.link</strong></a> ·
+  <a href="https://horonomos.com"><strong>yana.vutam.link</strong></a> ·
   <a href="https://github.com/Horonomos-laps/Yana-AI">Yana-AI</a> ·
   <a href="https://github.com/Horonomos-laps/Yana-studio">Yana-studio</a> ·
   <a href="https://github.com/Horonomos-laps/yana-web">yana-web</a> ·
